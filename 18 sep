@@ -1,0 +1,98 @@
+/* Audio controls styling */
+  .audio-player {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff8f6cc;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(255, 111, 97, 0.4);
+    padding: 6px 12px;
+    z-index: 99;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Happy Birthday, Taniya! <span class="heart">&#10084;</span></h1>
+  <p>Wishing you endless adventures and happiness on your special day!</p>
+</header>
+
+<div class="video-container">
+  <video autoplay muted loop>
+    <source src="https://cdn.pixabay.com/vimeo/249029195/Happy%20Birthday%20Animation-1280.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<div class="message">
+  <p>
+    Dear Taniya,
+    <br /><br />
+    On this beautiful day, may your heart bloom like the <span class="tree">🌳</span> trees you love so much, and your spirit soar on endless journeys. May laughter, love, and happiness fill every moment.
+    <br /><br />
+    Here's to the adventurous soul who inspires everyone around her. Keep shining bright and exploring life with passion and joy! 
+    <br /><br />
+    <span class="heart">&#10084;</span> With lots of love and warm wishes, always.
+  </p>
+</div>
+
+<div class="section">
+  <h2>Her Hobbies & Interests</h2>
+  <ul>
+    <li>Exploring new places and little adventures</li>
+    <li>Debating and sharing strong opinions</li>
+    <li>Creative video editing and making memories</li>
+    <li>Reading inspiring shayari and quotes</li>
+    <li>Being a little badmosh with a big heart</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>Quotes That Define Her</h2>
+  <div class="quote-container">
+    <div class="quote-slide">"Not all those who wander are lost, but I like to be a little badmosh on the way."</div>
+    <div class="quote-slide">"Adventure is the best way to learn who you really are."</div>
+    <div class="quote-slide">"Debate with passion, live with love."</div>
+    <div class="quote-slide">"A little mischief, a lot of courage."</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Photo Memories</h2>
+  <div class="gallery">
+    <img src="photo1.jpeg" alt="Memory 1">
+    <img src="photo2.jpeg" alt="Memory 2">
+    <img src="photo3.jpeg" alt="Memory 3">
+    <img src="photo4.jpeg" alt="Memory 4">
+    <img src="photo5.jpeg" alt="Memory 5">
+    <img src="photo6.jpeg" alt="Memory 6">
+    <img src="photo7.jpeg" alt="Memory 7">
+    <img src="photo8.jpeg" alt="Memory 8">
+    <img src="photo9.jpeg" alt="Memory 9">
+  </div>
+</div>
+
+<footer>
+  Made with <span class="heart">&#10084;</span> and love by your friend.
+</footer>
+
+<!-- Background music player -->
+<div class="audio-player">
+  <audio id="bg-music" src="https://example.com/sanson-ki-mala-flute-version.mp3" loop autoplay controls></audio>
+</div>
+
+<script>
+// Create multiple falling leaves at random positions and timings
+const leavesCount = 15;
+for (let i = 0; i < leavesCount; i++) {
+  const leaf = document.createElement('div');
+  leaf.classList.add('leaf');
+  leaf.style.left = Math.random() * 100 + 'vw';
+  leaf.style.animationDuration = (5 + Math.random() * 5) + 's';
+  leaf.style.animationDelay = (Math.random() * 15) + 's';
+  document.body.appendChild(leaf);
+}
+</script>
+</body>
+</html>
